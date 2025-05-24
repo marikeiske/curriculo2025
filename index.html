@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curso de Currículo Profissional</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+
+  <style>
+    body {
+      background: #f8f9fa;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.8rem;
+      color: #0d6efd !important;
+    }
+    #inicio {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+    }
+    .btn-light {
+      font-weight: 600;
+      color: #6610f2;
+      transition: background-color 0.3s ease;
+    }
+    .btn-light:hover {
+      background-color: #5b0eeb;
+      color: white;
+    }
+    .section-title {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: #333;
+    }
+    /* Ícones animados */
+    .animated-icon {
+      display: inline-block;
+    }
+
+    .bounce {
+      animation: bounce 2s infinite;
+    }
+
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+
+    .spin {
+      animation: spin 3s linear infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.1);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+    body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+   }
+
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Método MK </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link animated-link" href="#inicio">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link animated-link delay-1" href="#aprendizado">O que vai aprender</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link animated-link delay-2" href="#sobre">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link animated-link delay-3" href="#contato">Contato</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<style>
+/* Animações diferentes para cada nav-link */
+.animated-link {
+  position: relative;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* Underline animado padrão */
+.animated-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  left: 0;
+  bottom: -5px;
+  background-color: #6610f2; /* sua cor roxa */
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+/* Hover genérico para todos - underline crescendo */
+.animated-link:hover::after {
+  width: 100%;
+}
+
+/* Efeito 1: cor + leve scale */
+.animated-link:hover {
+  color: #6610f2;
+  transform: rotate(-3deg) scale(1.05);
+}
+
+/* Delay para cada link animar com leve atraso na cor */
+.delay-1:hover {
+  color: #137bf1; /* rosa */
+  transform: rotate(-3deg) scale(1.05);
+}
+
+.delay-2:hover {
+  color: #1479fd; /* laranja */
+  transform: rotate(-3deg) scale(1.05);
+}
+
+.delay-3:hover {
+  color: #1cc274; /* verde */
+  transform: rotate(-3deg) scale(1.05);
+}
+</style>
+
+
+  <!-- Hero Section -->
+  <section id="inicio" class="py-5 text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-4" data-aos="fade-down">Transforme seu Currículo e Conquiste sua Vaga</h1>
+      <p class="lead mb-5" data-aos="fade-up" data-aos-delay="200">
+        Aprenda a construir um currículo profissional que chama atenção dos recrutadores.
+      </p>
+      <a href="#contato" class="btn btn-light btn-lg" data-aos="zoom-in" data-aos-delay="400">Começar Agora</a>
+    </div>
+  </section>
+
+  <!-- O que você vai aprender -->
+  <section id="aprendizado" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center section-title mb-5" data-aos="fade-up">O que você vai aprender</h2>
+      <div class="row g-4">
+        <div class="col-md-4 text-center" data-aos="zoom-in">
+          <i class="bi bi-file-earmark-text-fill text-primary display-4 mb-3 animated-icon bounce"></i>
+          <h5 class="fw-bold">Escrever um Currículo Profissional</h5>
+          <p>Aprenda as palavras certas que chamam atenção dos recrutadores.</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+          <i class="bi bi-stars text-warning display-4 mb-3 animated-icon pulse"></i>
+          <h5 class="fw-bold">Se Destacar na Multidão</h5>
+          <p>Use estratégias que aumentam suas chances de ser chamado.</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="200">
+          <i class="bi bi-person-badge-fill text-success display-4 mb-3 animated-icon spin"></i>
+          <h5 class="fw-bold">Conquistar a Entrevista</h5>
+          <p>Seu currículo será um verdadeiro cartão de visitas profissional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Linha separadora -->
+  <div class="container my-5">
+    <hr style="border-top: 3px solid #6610f2; width: 80px; margin: 0 auto; border-radius: 5px;" />
+  </div>
+ <!-- Sobre Section -->
+<section id="sobre" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4" data-aos="fade-up">Sobre o Curso</h2>
+    <p class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+      Nosso curso é focado em te <strong>preparar</strong> para o mercado de trabalho com técnicas comprovadas para
+      <strong>construir</strong> um currículo que realmente funciona e <strong>destaca</strong> você entre os demais candidatos.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100 shadow-sm card-hover-scale">
+          <div class="card-body text-center">
+            <i class="bi bi-journal-text text-primary mb-3 fs-1"></i>
+            <h4>Conteúdo Atualizado</h4>
+            <p>Você terá acesso a materiais com as últimas tendências do mercado de trabalho.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100 shadow-sm card-hover-scale">
+          <div class="card-body text-center">
+            <i class="bi bi-people-fill text-warning mb-3 fs-1"></i>
+            <h4>Suporte Personalizado</h4>
+            <p>Receba feedback e suporte durante o aprendizado para garantir sua evolução.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card h-100 shadow-sm card-hover-scale">
+          <div class="card-body text-center">
+            <i class="bi bi-award-fill text-success mb-3 fs-1"></i>
+            <h4>Certificado </h4>
+            <p>Ao final, você receberá um certificado que valoriza seu currículo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Efeito hover para aumentar o card */
+  .card-hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .card-hover-scale:hover {
+    transform: scale(1.05);
+    z-index: 10; /* para ficar sobre outros elementos */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  }
+</style>
+
+<!-- Feedback Section -->
+<section id="feedback" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4" data-aos="fade-up">Depoimentos</h2>
+
+    <div id="feedbackCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="7000" data-aos="fade-up" data-aos-delay="100">
+      <div class="carousel-inner text-center px-5">
+        <!-- Item 1 -->
+        <div class="carousel-item active">
+          <p class="fs-5 fst-italic mb-3">
+            "Este curso mudou minha forma de pensar sobre currículos! Agora consigo chamar a atenção dos recrutadores."
+          </p>
+          <div class="text-warning mb-4">
+            ★★★★★
+          </div>
+          <h5 class="fw-semibold">Ana Clara</h5>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="carousel-item">
+          <p class="fs-5 fst-italic mb-3">
+            "As técnicas ensinadas são práticas e funcionam de verdade. Consegui a entrevista dos meus sonhos!"
+          </p>
+          <div class="text-warning mb-4">
+            ★★★★★
+          </div>
+          <h5 class="fw-semibold">Lucas Fernandes</h5>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="carousel-item">
+          <p class="fs-5 fst-italic mb-3">
+            "Ótimo suporte e material atualizado. Me sinto muito mais confiante para o mercado de trabalho."
+          </p>
+          <div class="text-warning mb-4">
+            ★★★★★
+          </div>
+          <h5 class="fw-semibold">Mariana Silva</h5>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="prev" aria-label="Anterior">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="next" aria-label="Próximo">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Fade animation para os itens do carousel */
+  #feedbackCarousel .carousel-item {
+    transition: opacity 0.8s ease-in-out;
+    opacity: 0;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+  }
+
+  #feedbackCarousel .carousel-item.active {
+    opacity: 1;
+    position: relative;
+  }
+
+  /* Estilo e animação para as setas do carousel */
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 45px;
+    height: 46px;
+    background-color: #6f42c1; /* Roxo */
+    border-radius: 50%;
+    top: 60%;
+    transform: translateY(-50%);
+    opacity: 0.85;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 2px 6px rgba(111, 66, 193, 0.4));
+  }
+
+  .carousel-control-prev:hover,
+  .carousel-control-next:hover {
+    background-color: #7e57c2;
+    transform: translateY(-50%) scale(1.1);
+    opacity: 1;
+  }
+
+  /* Ícones das setas com cor branca */
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-image: none;
+    font-size: 24px;
+    color: white;
+    user-select: none;
+  }
+
+  /* Setas usando pseudo-elementos para melhor controle */
+  .carousel-control-prev-icon::before {
+    content: '‹'; /* seta para esquerda */
+    font-weight: bold;
+    font-size: 30px;
+  }
+
+  .carousel-control-next-icon::before {
+    content: '›'; /* seta para direita */
+    font-weight: bold;
+    font-size: 30px;
+  }
+</style>
+
+  <!-- Linha separadora -->
+  <div class="container my-5">
+    <hr style="border-top: 3px solid #6610f2; width: 80px; margin: 0 auto; border-radius: 5px;" />
+  </div>
+
+  <!-- Contato Section -->
+<section id="contato" class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="fw-bold mb-4">Quero começar agora!</h2>
+                <p class="mb-5">Clique no botão abaixo e garanta sua vaga no curso de currículo profissional.</p>
+                <a href="https://pay.kirvano.com/3a592ffa-a4b6-43cc-b60d-8733f3a96885" target="_blank" class="btn btn-primary btn-lg px-5">
+                    Fazer minha inscrição
+                    <i class="bi bi-arrow-right-circle ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4 position-relative">
+  <div class="container d-flex flex-column align-items-center text-center">
+    <div>
+      <h5 class="fw-bold">Método MK</h5>
+      <p class="mb-0">© 2025. Todos os direitos reservados.</p>
+    </div>
+  </div>
+  <a href="https://www.instagram.com/marianakeiske/" class="position-absolute top-50 end-0 translate-middle-y text-white me-3 instagram-icon" style="font-size: 1.5rem;">
+    <i class="bi bi-instagram"></i>
+  </a>
+</footer>
+<!-- Botão Voltar ao Topo -->
+<button id="btnTopo" title="Voltar ao topo">
+  ↑
+</button>
+
+<style>
+  #btnTopo {
+    position: fixed;
+    bottom: 40px;
+    right: 30px;
+    z-index: 100;
+    background-color: #6f42c1; /* roxo */
+    color: white;
+    border: none;
+    outline: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(111, 66, 193, 0.6);
+  }
+  #btnTopo:hover {
+    background-color: #7e57c2;
+    transform: scale(1.1);
+  }
+  #btnTopo.show {
+    opacity: 1;
+  }
+</style>
+
+<script>
+  // Seleciona o botão
+  const btnTopo = document.getElementById("btnTopo");
+
+  // Quando o usuário rolar a página para baixo 100px, mostra o botão
+  window.onscroll = function() {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      btnTopo.classList.add("show");
+    } else {
+      btnTopo.classList.remove("show");
+    }
+  };
+
+  // Quando o botão for clicado, sobe suavemente ao topo
+  btnTopo.addEventListener("click", () => {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+</script>
+
+
+
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 800,
+      easing: "ease-in-out",
+    });
+  </script>
+</body>
+</html>
